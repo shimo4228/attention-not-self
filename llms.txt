@@ -8,13 +8,13 @@
 
 ## Recommended reading order
 
-1. [`graph.jsonld`](graph.jsonld) — structured knowledge graph (353 nodes, schema.org JSON-LD)
+1. [`graph.jsonld`](graph.jsonld) — structured knowledge graph (380 nodes, schema.org JSON-LD)
 2. [`llms-full.txt`](llms-full.txt) — full FAQ + glossary + prior research reference table
 3. Individual essays under "Essays" sections below
 
 ## Core documentation
 
-- [`graph.jsonld`](graph.jsonld): JSON-LD knowledge graph (353 nodes: 11 themes, 22 essays, 5 traditions, ~140 dharmas, ~42 concepts, 11 frameworks, 104 references). Interactive viewer at https://shimo4228.github.io/attention-not-self/
+- [`graph.jsonld`](graph.jsonld): JSON-LD knowledge graph (380 nodes: 12 themes, 24 essays, 5 traditions, ~140 dharmas, ~42 concepts, 11 frameworks, 128 references). Interactive viewer at https://shimo4228.github.io/attention-not-self/
 - [Full AI Reference](llms-full.txt): self-contained FAQ, glossary, and prior research references for AI agents
 - [README (English)](README.en.md): human-facing project overview
 - [README (Japanese, canonical)](README.md): 日本語版プロジェクト正本
@@ -99,16 +99,12 @@ Applies W. B. Gallie's "essentially contested concepts" (1956; seven conditions,
 - Published 2026-11-15: [note (Japanese)](https://note.com/sakamaki4228/n/ne1d4a117954e), [Substack (English)](https://shimo4228.substack.com/p/is-sectarian-dispute-a-failure-of).
 - [figures/](figures/): three animated figures used in both versions (the championship with no referee; the seven conditions applied to Buddhism; three ways of treating a use one rejects). SVG sources and GIFs, Japanese and English.
 
-## Research reports
-
-Survey reports that are not theme essays.
-
-### Who certifies a "sudden awakening"? Comparing concepts of transformative experience (2026-11-29)
+## Essays — Theme 12: Who certifies a "sudden awakening"? Comparing concepts of transformative experience (2026-11-29)
 
 Takes the podcast *Pivot Points* (Oshan Jarow, 2026), which defines a "pivot point" as the first meditation experience that changes what one thinks is possible, and compares about 30 neighbouring concepts on six axes (definition, source, temporal structure, epistemic status, whether lasting change is part of the definition, valuation and context-dependence): James on conversion and mysticism, Starbuck, Maslow's peak and plateau experiences, Stace / Hood / MEQ30, Miller's quantum change, Taves's attribution approach, Yaden's self-transcendent experience, L. A. Paul's transformative experience, Kuhn's gestalt switch and Wittgenstein's aspect-dawning, Aha! research and the Eureka heuristic (Laukkonen et al. 2020, 2022), Brouwer & Carhart-Harris's pivotal mental states, Letheby, Theravāda path and fruition with reviewing knowledge, the Sarvāstivāda path of seeing (16 moments), Chan/Zen sudden and gradual awakening and *inka*, Tibetan pointing-out instruction, Lindahl et al.'s Varieties of Contemplative Experience, and cessation research. Main finding: what most separates the concepts is what identifies an experience as transformative (phenomenology, outcome, attribution, or a tradition's certification), not its speed or content; every tradition places a second-order recognition mechanism after the experience, which the "pivot point" category leaves out. Connects to Ganeri's attentive true belief and to Themes 7 and 8 as open questions. AI-mediated writing; claims not checked against a primary source are marked "unverified". Follow-up theme candidate: [Issue #6](https://github.com/shimo4228/attention-not-self/issues/6).
 
-- [Who Certifies a Sudden Awakening?](research-reports/Who%20Certifies%20a%20Sudden%20Awakening%20-%20Comparing%20Concepts%20of%20Transformative%20Experience.md): English version.
-- [突然の目覚めは誰が認定するのか（日本語）](research-reports/%E7%AA%81%E7%84%B6%E3%81%AE%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AF%E8%AA%B0%E3%81%8C%E8%AA%8D%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%20-%20%E8%BB%A2%E6%8F%9B%E4%BD%93%E9%A8%93%E3%81%AE%E6%A6%82%E5%BF%B5%E6%AF%94%E8%BC%83%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md): Japanese version.
+- [Who Certifies a Sudden Awakening?](Who%20Certifies%20a%20Sudden%20Awakening%20-%20Comparing%20Concepts%20of%20Transformative%20Experience.md): English canonical version.
+- [突然の目覚めは誰が認定するのか（日本語）](%E7%AA%81%E7%84%B6%E3%81%AE%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AF%E8%AA%B0%E3%81%8C%E8%AA%8D%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%20-%20%E8%BB%A2%E6%8F%9B%E4%BD%93%E9%A8%93%E3%81%AE%E6%A6%82%E5%BF%B5%E6%AF%94%E8%BC%83%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md): Japanese mirror.
 
 ## Comparison tables (data)
 

@@ -5,7 +5,7 @@
 ## Tech Stack
 
 - 資料中心（Markdown, PDF, xlsx）
-- 知識グラフ: `graph.jsonld`（schema.org + 独自 `ans:` 語彙、353 ノード）
+- 知識グラフ: `graph.jsonld`（schema.org + 独自 `ans:` 語彙、380 ノード）
 - Viewer: React + Vite + react-force-graph (2D/3D)、Node.js 20+
 - GitHub Pages で `docs/` を配信、live URL: https://shimo4228.github.io/attention-not-self/
 
@@ -13,10 +13,9 @@
 
 ```
 attention-not-self/
-├── *.md                       # 11 テーマ × 日英の論考 22 本 + README + TABLES
+├── *.md                       # 12 テーマ × 日英の論考 24 本 + README + TABLES
 ├── lean/                      # テーマ10 の Lean 4 ソース（`lean lean/FourTruths.lean` で検証、Mathlib 不要）
 ├── figures/                   # 論考に入れる動く図。SVG（`data-step` で現れる順を持つ）が正本、GIF はそこから作る
-├── research-reports/          # テーマ論考ではない調査レポート（日英）
 ├── reading-notes/             # Ganeri『Attention, Not Self』の章別読書ノート（日英）と訳語集 glossary.md
 ├── csv/                       # 三大アビダルマ法対照表の per-sheet 出力
 ├── 三大アビダルマ法対照表.xlsx  # 元データ
@@ -53,7 +52,7 @@ attention-not-self/
 - 2026-11-14: v0.6.0 release（Zenodo）。テーマ10・11 を収録
 - 2026-11-15: テーマ11 の日英に動く図 3 枚を追加（審判のいない選手権 / 七つの条件の当てはめ / 退けた相手の扱い方）。`figures/` を新設。v0.6.0 には入っていない
 - 2026-11-15: テーマ11 を公開。JA は note（https://note.com/sakamaki4228/n/ne1d4a117954e）、EN は Substack（https://shimo4228.substack.com/p/is-sectarian-dispute-a-failure-of）。公開前に、まとめの段落と図2 で条件3 を「読む位置で変わる」の側に直した
-- 2026-11-29: 調査レポート「「突然の目覚め」は誰が認定するのか ── 転換体験の概念比較」（日英）を `research-reports/` に追加。Pivot Points（Oshan Jarow）の pivot point を起点に約 30 概念を六つの軸で比較（AI メディエイト執筆）。今後のテーマ候補として Issue #6。graph には未反映
+- 2026-11-29: テーマ12「「突然の目覚め」は誰が認定するのか ── 転換体験の概念比較」（日英）追加。Pivot Points（Oshan Jarow）の pivot point を起点に、回心・至高体験・神秘体験・transformative experience・pivotal mental states・Aha!・道果・見道・見性・指摘の教えなど約 30 概念を六つの軸で比較し、分かれ目は「何が転換を同定するか」だと整理（AI メディエイト執筆。資料の確認状況を本文に「未確認」で表示）。graph 353→380 ノード（theme 1 + essay 2 + reference 24）、references 104→128。今後のテーマ候補は Issue #6
 
 ## 外部照合先
 
