@@ -29,6 +29,12 @@ Language: 日本語 | [English](README.en.md)
 | 10 | 四諦はトートロジーか | 四諦を Lean 4 で形式化し、定義だけで決まる骨組み（集→滅→道）と反例が作れる中身（苦がある・原因は渇愛・除く実践がある）を仕分ける（形式検証ノート。AI メディエイト執筆、コードは [`lean/FourTruths.lean`](lean/FourTruths.lean)） | [📄](%E5%9B%9B%E8%AB%A6%E3%81%AF%E3%83%88%E3%83%BC%E3%83%88%E3%83%AD%E3%82%B8%E3%83%BC%E3%81%8B%20-%20Lean%E3%81%A7%E9%AA%A8%E7%B5%84%E3%81%BF%E3%81%A8%E4%B8%AD%E8%BA%AB%E3%82%92%E4%BB%95%E5%88%86%E3%81%91%E3%82%8B%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md) | [📄](Are%20the%20Four%20Noble%20Truths%20a%20Tautology%20-%20Sorting%20Skeleton%20from%20Content%20with%20Lean.md) |
 | 11 | 宗派の争いは、仏教の失敗なのか | ギャリーの「本質的に論争的な概念」（1956）の七条件と二階の認識を、部派・宗派の分裂と法華経の方便に当て、当てはまるところ・ぶつかるところ・読み方で割れるところを分ける。いちばん当てはまりにくいのは条件7（競い合いが手本の達成を育てる）と読み、二階の認識が争いを和らげるのか、つかみ方を洗練させるだけなのかは問いとして残す（AI メディエイト執筆。資料をどこまで確かめたかを末尾に明記） | [📄](%E5%AE%97%E6%B4%BE%E3%81%AE%E4%BA%89%E3%81%84%E3%81%AF%E4%BB%8F%E6%95%99%E3%81%AE%E5%A4%B1%E6%95%97%E3%81%AA%E3%81%AE%E3%81%8B%20-%20%E3%82%AE%E3%83%A3%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%AC%E8%B3%AA%E7%9A%84%E3%81%AB%E8%AB%96%E4%BA%89%E7%9A%84%E3%81%AA%E6%A6%82%E5%BF%B5%E3%81%A7%E8%AA%AD%E3%82%80%E5%88%86%E8%A3%82%E3%81%A8%E6%96%B9%E4%BE%BF%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md) | [📄](Is%20Sectarian%20Dispute%20a%20Failure%20of%20Buddhism%20-%20Reading%20Schism%20and%20Skillful%20Means%20with%20Gallie.md) |
 
+### 調査レポート
+
+| テーマ | 一行要約 | 日本語 | English |
+|--------|---------|:------:|:-------:|
+| 「突然の目覚め」は誰が認定するのか | 瞑想上のブレークスルーを「pivot point」と呼ぶポッドキャストを起点に、回心・至高体験・神秘体験・transformative experience・pivotal mental states・Aha!・道果・見道・見性・指摘の教えなど約 30 の転換体験概念を六つの軸で比べる。分かれ目は時間構造ではなく「何が転換を同定するか」（現象学・結果・帰属・伝統の認証）だと整理する（AI メディエイト執筆。資料の確認状況を本文に表示。今後のテーマ候補は [Issue #6](https://github.com/shimo4228/attention-not-self/issues/6)） | [📄](research-reports/%E7%AA%81%E7%84%B6%E3%81%AE%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AF%E8%AA%B0%E3%81%8C%E8%AA%8D%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%20-%20%E8%BB%A2%E6%8F%9B%E4%BD%93%E9%A8%93%E3%81%AE%E6%A6%82%E5%BF%B5%E6%AF%94%E8%BC%83%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md) | [📄](research-reports/Who%20Certifies%20a%20Sudden%20Awakening%20-%20Comparing%20Concepts%20of%20Transformative%20Experience.md) |
+
 ### 対照表データ（複数形式）
 
 | ファイル | 用途 |
