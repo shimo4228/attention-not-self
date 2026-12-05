@@ -95,6 +95,8 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | viṣaya | objective field | — | 境 | | `本文 ch13` |
 | āpātha（āpātham āgacchati） | avenue / field（come to the avenue of the mind-door） | — | 路（意門の路に来る） | Ganeri はこれを「焦点を結ぶ」と言い換える。注意を持ち込む箇所として検討ノート参照 | `本文 ch13` |
 | sampaṭicchana / santīraṇa / voṭṭhapana | receiving / investigating / determining | `ans:concept/citta-vithi` | 領受／推度／確定 | 心路過程の段階 | `本文 ch13` |
+| rūpa / vedanā / saññā / saṅkhāra / viññāṇa（五蘊） | material form / feeling / recognition / constructing activity / cognizance | `ans:dharma/vedana` / `ans:dharma/samjna`（受・想） | 色／受／想／行／識 | Ganeri は行（saṅkhāra）に焦点的注意・置かれた注意・実行制御を含める | `本文 ch14` |
+| yanta | mechanical doll / device | — | 機械仕掛け（の人形） | 第13章の「機械仕掛けの助けで瞼を開けるのではない」と同じ語 | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -170,3 +172,10 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | rehearsed / effortful / moral attention | 反復された注意（念）／努力を要する注意（意図）／道徳的注意（気づかい） | Ganeri の注意の分類 | `本文 ch13` |
 | defeaters / determinables | 無効化要因／確定可能者 | | `本文 ch13` |
 | epistemic improvement | 認識の改善 | | `本文 ch13` |
+| Identifying Persons | 人格を同一化する | 第14章の章題。「同定する」との両義 | `本文 ch14` |
+| autonomy / alienation / identification | 自律／疎外／同一化 | Frankfurt | `本文 ch14` |
+| wholehearted / have a stake | 全心である／賭けている | Frankfurt | `本文 ch14` |
+| first-order effective desire / second-order desire | 一階の実効的な欲求／二階の欲求 | Frankfurt。Ganeri は高階の説明を手放す | `本文 ch14` |
+| Authorship View | 作者説 | 心的行為を遂行する制御者としての自己を立てる見方 | `本文 ch14` |
+| focal attention / placed attention / executive control | 焦点的注意／置かれた注意／実行制御 | 焦点的注意＝作意、置かれた注意＝一境性（表 1） | `本文 ch14` |
+| ownership deficits | 所有の欠損 | ownership＝所有（表 2 既出）に揃えた | `本文 ch14` |
