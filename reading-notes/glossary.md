@@ -97,6 +97,13 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | sampaṭicchana / santīraṇa / voṭṭhapana | receiving / investigating / determining | `ans:concept/citta-vithi` | 領受／推度／確定 | 心路過程の段階 | `本文 ch13` |
 | rūpa / vedanā / saññā / saṅkhāra / viññāṇa（五蘊） | material form / feeling / recognition / constructing activity / cognizance | `ans:dharma/vedana` / `ans:dharma/samjna`（受・想） | 色／受／想／行／識 | Ganeri は行（saṅkhāra）に焦点的注意・置かれた注意・実行制御を含める | `本文 ch14` |
 | yanta | mechanical doll / device | — | 機械仕掛け（の人形） | 第13章の「機械仕掛けの助けで瞼を開けるのではない」と同じ語 | `本文 ch14` |
+| satta | living being / being | — | 有情（生きもの） | 識をもつもの。Buddhaghosa の語源説明では「執着された」（satta） | `本文 ch14` |
+| nāma-rūpa | minded body | — | 名色（心をもつ身体） | | `本文 ch14` |
+| puggala / poso | person | — | 人格（補特伽羅）／人 | | `本文 ch14` |
+| khandha-santāna | causal sequence of embodied psychological occurrences | — | 蘊の相続 | Siderits らのパーフィット的な仏教人格論の基礎 | `本文 ch14` |
+| vedanā | felt evaluation | `ans:dharma/vedana` | 受（感じられた評価） | Ganeri は能動的に規範的な査定とみる | `本文 ch14` |
+| saññā | identification（屠殺者の比喩） | `ans:dharma/samjna` | 想（訳文では「認知」） | Ganeri が identification を当てる箇所あり。Frankfurt の identification（同一化）と衝突するので、saññā には「同一化」を当てない | `本文 ch14` |
+| aviññāṇa | wrong belief and mistaken conception | — | 誤った信念と誤った考え | Ganeri の綴りのまま。avijjā（無明）の誤記の可能性あり、要確認 | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -179,3 +186,12 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | Authorship View | 作者説 | 心的行為を遂行する制御者としての自己を立てる見方 | `本文 ch14` |
 | focal attention / placed attention / executive control | 焦点的注意／置かれた注意／実行制御 | 焦点的注意＝作意、置かれた注意＝一境性（表 1） | `本文 ch14` |
 | ownership deficits | 所有の欠損 | ownership＝所有（表 2 既出）に揃えた | `本文 ch14` |
+| M-predicates / P-predicates | M 述語／P 述語 | Strawson | `本文 ch14` |
+| animalist conception | 動物主義的な考え方 | | `本文 ch14` |
+| axiological | 価値論的 | | `本文 ch14` |
+| detached governance | 切り離された統治 | 作者説の自己がもつとされる制御 | `本文 ch14` |
+| liberal / hard naturalism | リベラルな自然主義／ハードな自然主義 | Strawson 1985 | `本文 ch14` |
+| realm of law / space of reasons | 法則の領域／理由の空間 | Sellars | `本文 ch14` |
+| token-identical | トークン同一 | | `本文 ch14` |
+| locus of significance and suffering | 意義と苦の場 | Ganeri の有情の規定 | `本文 ch14` |
+| sentience / intentional consciousness | 感覚性／志向的な意識 | 識の二つの読み | `本文 ch14` |
