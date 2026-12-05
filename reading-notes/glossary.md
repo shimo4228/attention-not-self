@@ -80,15 +80,21 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | sākṣātkaraṇa | direct acquaintance | — | 直接の見知り | 英語 direct acquaintance の訳（表 2）と揃えた | `本文 ch13` |
 | pratyabhijñā | recognition | — | 再認 | シヴァ派再認派の名の由来 | `本文 ch13` |
 | ānejjappatte ceto | absorbed attention | — | 不動に達した心 | Ganeri の英語は「没入した注意」 | `本文 ch13` |
-| anussava | testimony | — | 伝聞（英語 testimony は「証言」） | 「見られたもの」「聞かれたもの」「両者の結合」の「聞かれたもの」の源 | `本文（章未確認）` |
-| paccakkhato | personally | — | 自ら直接に | 現量（pratyakṣa）と同根 | `本文（章未確認）` |
-| ārammaṇa-abhimukkha | facing the object | — | 対象に面する | | `本文（章未確認）` |
-| sambandha | relation | — | 関係 | Ganeri は後の vyāpti（遍充）の初期の語とみる | `本文（章未確認）` |
-| vyāpti | inference-warranting relation | — | 遍充 | インド論理学の定訳 | `本文（章未確認）` |
-| upacāra | metaphor and metonymy | — | 隠喩と換喩（転義） | | `本文（章未確認）` |
-| mukhamatta | mere headings | — | 見出しにすぎない | 端緒のみ、とも | `本文（章未確認）` |
-| saddhā / ruci / ākāra-paritakka / diṭṭhi-nijjhāna-khanti | faith / preferences / estimating / choice after pondering over views | — | 信／好み／推量／見解を熟慮したうえでの受容 | M ii. 170 の、真実にも虚偽にもなりうるものの列挙 | `本文（章未確認）` |
-| kusala-citta | profitable consciousness | — | 善心 | profitable は Ñāṇamoli 系の訳語 | `本文（章未確認）` |
+| anussava | testimony | — | 伝聞（英語 testimony は「証言」） | 「見られたもの」「聞かれたもの」「両者の結合」の「聞かれたもの」の源 | `本文 ch13` |
+| paccakkhato | personally | — | 自ら直接に | 現量（pratyakṣa）と同根 | `本文 ch13` |
+| ārammaṇa-abhimukkha | facing the object | — | 対象に面する | | `本文 ch13` |
+| sambandha | relation | — | 関係 | Ganeri は後の vyāpti（遍充）の初期の語とみる | `本文 ch13` |
+| vyāpti | inference-warranting relation | — | 遍充 | インド論理学の定訳 | `本文 ch13` |
+| upacāra | metaphor and metonymy | — | 隠喩と換喩（転義） | | `本文 ch13` |
+| mukhamatta | mere headings | — | 見出しにすぎない | 端緒のみ、とも | `本文 ch13` |
+| saddhā / ruci / ākāra-paritakka / diṭṭhi-nijjhāna-khanti | faith / preferences / estimating / choice after pondering over views | — | 信／好み／推量／見解を熟慮したうえでの受容 | M ii. 170 の、真実にも虚偽にもなりうるものの列挙 | `本文 ch13` |
+| kusala-citta | profitable consciousness | — | 善心 | profitable は Ñāṇamoli 系の訳語 | `本文 ch13` |
+| paññā（梵 prajñā） | insight | `ans:dharma/prajna` | 慧 | Ganeri は照明に似た固有の現象性をもつとする（識との対比） | `本文 ch13` |
+| viññāṇa | conscious awareness | — | 識 | | `本文 ch13` |
+| ākāra | image / form / aspect | — | 行相 | Ganeri はブッダゴーサ以後の表象主義の核とみる（第4章） | `本文 ch13` |
+| viṣaya | objective field | — | 境 | | `本文 ch13` |
+| āpātha（āpātham āgacchati） | avenue / field（come to the avenue of the mind-door） | — | 路（意門の路に来る） | Ganeri はこれを「焦点を結ぶ」と言い換える。注意を持ち込む箇所として検討ノート参照 | `本文 ch13` |
+| sampaṭicchana / santīraṇa / voṭṭhapana | receiving / investigating / determining | `ans:concept/citta-vithi` | 領受／推度／確定 | 心路過程の段階 | `本文 ch13` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -144,9 +150,23 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | lived through | 生き抜かれる | 自分の経験について言う（付帯現前との対比） | `本文 ch13` |
 | blueprint + adaptation | 設計図＋適応 | ūha の祭式転用の型 | `本文 ch13` |
 | reductio ad absurdum | 帰謬法 | | `本文 ch13` |
-| perceptual / reflective / testimonial attention | 知覚的注意／反省的注意／証言的注意 | Chun の区別（知覚的・反省的）を Ganeri が証言で拡張した三分 | `本文（章未確認）` |
-| testimony | 証言 | 原語 anussava は「伝聞」（表 1） | `本文（章未確認）` |
-| the seen / the heard / the combination of both | 見られたもの／聞かれたもの／両者の結合 | | `本文（章未確認）` |
-| come into focus in the mind-door | 意門において焦点を結ぶ | focusing＝作意の系列。「意門の路に来る」（avenue）とも訳す | `本文（章未確認）` |
-| imaginative construction | 想像的構成 | Karunadasa の語 | `本文（章未確認）` |
-| epistemic standing / gain in justification | 認識的地位／正当化の利得 | | `本文（章未確認）` |
+| perceptual / reflective / testimonial attention | 知覚的注意／反省的注意／証言的注意 | Chun の区別（知覚的・反省的）を Ganeri が証言で拡張した三分 | `本文 ch13` |
+| testimony | 証言 | 原語 anussava は「伝聞」（表 1） | `本文 ch13` |
+| the seen / the heard / the combination of both | 見られたもの／聞かれたもの／両者の結合 | | `本文 ch13` |
+| come into focus in the mind-door | 意門において焦点を結ぶ | focusing＝作意の系列。「意門の路に来る」（avenue）とも訳す | `本文 ch13` |
+| imaginative construction | 想像的構成 | Karunadasa の語 | `本文 ch13` |
+| epistemic standing / gain in justification | 認識的地位／正当化の利得 | | `本文 ch13` |
+| demonstrative singular thought | 指示的な単称思考 | | `本文 ch13` |
+| selective attention | 選択的注意 | | `本文 ch13` |
+| sixth sense | 第六の感官 | 意根を感官とみる初期仏教の説。Ganeri はブッダゴーサがこれを退けたとする | `本文 ch13` |
+| cognitive phenomenology | 認知的現象性 | phenomenology＝現象性（proprietary phenomenology＝固有の現象性に揃える） | `本文 ch13` |
+| what-it-is-likeness | 「それがどのようであるか」 | | `本文 ch13` |
+| grounding hypothesis / grounded cognition | 基づけ仮説／接地された認知 | embodied cognition（身体化された認知）は身体と触覚、grounded は全感覚様相 | `本文 ch13` |
+| inner speech / sensory manifold | 内語／感覚的多様 | | `本文 ch13` |
+| Transparency Thesis | 透明性テーゼ | 自己知について | `本文 ch13` |
+| Representationalism / Intentionalism / Relationism | 表象主義／志向主義／関係主義 | | `本文 ch13` |
+| Attentivism | 注意主義 | Ganeri の造語。知覚は環境に注意を向ける活動。attentionalist（注意説）とは別語 | `本文 ch13` |
+| amodal symbols | 非様相的なシンボル | | `本文 ch13` |
+| rehearsed / effortful / moral attention | 反復された注意（念）／努力を要する注意（意図）／道徳的注意（気づかい） | Ganeri の注意の分類 | `本文 ch13` |
+| defeaters / determinables | 無効化要因／確定可能者 | | `本文 ch13` |
+| epistemic improvement | 認識の改善 | | `本文 ch13` |
