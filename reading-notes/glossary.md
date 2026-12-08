@@ -104,6 +104,16 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | vedanā | felt evaluation | `ans:dharma/vedana` | 受（感じられた評価） | Ganeri は能動的に規範的な査定とみる | `本文 ch14` |
 | saññā | identification（屠殺者の比喩） | `ans:dharma/samjna` | 想（訳文では「認知」） | Ganeri が identification を当てる箇所あり。Frankfurt の identification（同一化）と衝突するので、saññā には「同一化」を当てない | `本文 ch14` |
 | aviññāṇa | wrong belief and mistaken conception | — | 誤った信念と誤った考え | Ganeri の綴りのまま。avijjā（無明）の誤記の可能性あり、要確認 | `本文 ch14` |
+| kusala / akusala | wholesome, skilful / unwholesome, unskilful | — | 善／不善 | Ganeri は「健全」と「巧み」の両義を併記。善心（kusala-citta）の行と同じ語 | `本文 ch14` |
+| nibbidā (nirvid, nirveda) | revulsion / disgust | — | 厭うこと（厭離）／文脈により嫌悪 | Ganeri は情動としての disgust と読み、病原体回避の研究に結ぶ。経典では解脱に導く過程 | `本文 ch14` |
+| virāga | dispassion | — | 離貪 | Ganeri は嫌悪の「反転像」とする | `本文 ch14` |
+| paṭivāpeti / upasaṃharati | turns away / directs towards | — | 背ける／向ける | M i. 435–6。注意の向け外しとして読まれる | `本文 ch14` |
+| amata dhātu | deathless element | — | 不死の界 | | `本文 ch14` |
+| parato | alien | — | 他なるもの | | `本文 ch14` |
+| śūnya | empty | — | 空 | ここでは仏陀という人格が「空」の意 | `本文 ch14` |
+| anyāpoha | exclusion of the other | — | 他の排除（アポーハ） | 同一化の類を否定で取り出す構文の例として | `本文 ch14` |
+| paryudāsa / prasajya (pratiṣedha) | — | — | 定立否定（相対否定）／非定立否定（絶対否定） | 同一化は paryudāsa の側、と Ganeri | `本文 ch14` |
+| sammoha | delusion | — | 迷妄 | 表 2 の delusion と同じ訳 | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -195,3 +205,15 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | token-identical | トークン同一 | | `本文 ch14` |
 | locus of significance and suffering | 意義と苦の場 | Ganeri の有情の規定 | `本文 ch14` |
 | sentience / intentional consciousness | 感覚性／志向的な意識 | 識の二つの読み | `本文 ch14` |
+| preference / acceptance / character | 選好／受容／性格 | Ekstrom の語 | `本文 ch14` |
+| critical-evaluative faculty | 批判的評価の能力 | Ekstrom | `本文 ch14` |
+| agent causation / event-causal | 行為者因果／出来事因果 | | `本文 ch14` |
+| disattend / disattention | 注意を外す／注意を外すこと | 二階の欲求の代わりに Ganeri が置く機構 | `本文 ch14` |
+| attention window / distractor-exclusion | 注意の窓／妨害刺激の排除 | | `本文 ch14` |
+| disaffection | 疎ましさ | 嫌悪が和らいだ態度も含めて | `本文 ch14` |
+| privative / exclusion class | 欠如的／排除類 | 同一化には肯定的な内容がない、という主張 | `本文 ch14` |
+| apophatic | 否定による（アポファティック） | | `本文 ch14` |
+| authenticity | 真正性 | | `本文 ch14` |
+| defeating condition / normatively isolated | 無効化する条件／規範的に孤立した | 疎外は注意による正当化を無効にする | `本文 ch14` |
+| negative cognitive penetration | 否定的な認知的浸透 | ch6 の議論の参照 | `本文 ch14` |
+| personal / subpersonal | 人格的／下位人格的 | Dennett の区別 | `本文 ch14` |
