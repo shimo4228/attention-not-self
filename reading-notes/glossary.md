@@ -114,6 +114,13 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | anyāpoha | exclusion of the other | — | 他の排除（アポーハ） | 同一化の類を否定で取り出す構文の例として | `本文 ch14` |
 | paryudāsa / prasajya (pratiṣedha) | — | — | 定立否定（相対否定）／非定立否定（絶対否定） | 同一化は paryudāsa の側、と Ganeri | `本文 ch14` |
 | sammoha | delusion | — | 迷妄 | 表 2 の delusion と同じ訳 | `本文 ch14` |
+| bhāva | living being（satta と並べて） | — | 生きもの | Ganeri の綴り。bhava（有）の意か要確認。Burnet の免疫的「自己」に近い語として出る | `本文 ch14` |
+| atta（梵 ātman） | 'mythical S' | — | 我（「神話的な S」） | 仏教が退ける自己。Burnet の「自己」・Ekstrom の自己とは別 | `本文 ch14` |
+| indriya | faculty（Ganeri は不適切な訳とする） | — | 根 | 「能力」と訳さない。Ganeri は過程の制御を強調する語と読む | `本文 ch14` |
+| jīvitindriya（Ganeri の表記 arūpa-jīvit-indriya） | life-faculty | `ans:dharma/jivitindriya-caitta` / `ans:dharma/jivitindriya-rupa` | 命根（非色の命根／色の命根） | Ganeri は arūpa と書くが、引く Path 447 [xiv. 59] は色の命根の段（検討ノート A9） | `本文 ch14` |
+| anupālana / sahaja-rūpānupālana | maintaining / maintaining co-emergent kinds of matter | — | 維持／倶生の色の維持 | Tin は watching | `本文 ch14` |
+| ṭhiti | endurance | — | 住 | 身体における生の維持 | `本文 ch14` |
+| āyu | persistence | — | 寿 | 命根の別名 | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -217,3 +224,13 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | defeating condition / normatively isolated | 無効化する条件／規範的に孤立した | 疎外は注意による正当化を無効にする | `本文 ch14` |
 | negative cognitive penetration | 否定的な認知的浸透 | ch6 の議論の参照 | `本文 ch14` |
 | personal / subpersonal | 人格的／下位人格的 | Dennett の区別 | `本文 ch14` |
+| immune self / self and nonself | 免疫的自己／自己と非自己 | Burnet。仏教の atta とは別 | `本文 ch14` |
+| autologous / allograft | 自己由来の／同種移植片 | | `本文 ch14` |
+| (immune) tolerance / intolerance | （免疫）寛容／不寛容 | 欠如的な概念として | `本文 ch14` |
+| autoimmunity / self-surveillance | 自己免疫／自己監視 | Ganeri は前者を思考吹入、後者を意識・意に対応させる | `本文 ch14` |
+| inserted thought | 思考吹入 | 第1節の inserted（吹き込まれた）と同じ | `本文 ch14` |
+| subdoxastic | 信念より下の水準の | | `本文 ch14` |
+| subsistence cause / efficient cause | 存続因／作用因 | 命根は前者 | `本文 ch14` |
+| autopoiesis（Ganeri の綴り autopoesis） | オートポイエーシス | graph `ans:framework/autopoiesis` | `本文 ch14` |
+| sense-making / enact, bring forth | 意味づけ／実現する、産出する | Thompson & Stapleton | `本文 ch14` |
+| cognitive regulation | 認知の調整 | | `本文 ch14` |
