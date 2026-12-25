@@ -121,6 +121,8 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | anupālana / sahaja-rūpānupālana | maintaining / maintaining co-emergent kinds of matter | — | 維持／倶生の色の維持 | Tin は watching | `本文 ch14` |
 | ṭhiti | endurance | — | 住 | 身体における生の維持 | `本文 ch14` |
 | āyu | persistence | — | 寿 | 命根の別名 | `本文 ch14` |
+| upāya | cognitive skill | — | 方便（訳文では「認知的な技能」と併記） | Ganeri は認知的な技能と熟達の役割として挙げる | `本文 ch14` |
+| Pudgalavāda | — | — | 補特伽羅論者 | | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -234,3 +236,13 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | autopoiesis（Ganeri の綴り autopoesis） | オートポイエーシス | graph `ans:framework/autopoiesis` | `本文 ch14` |
 | sense-making / enact, bring forth | 意味づけ／実現する、産出する | Thompson & Stapleton | `本文 ch14` |
 | cognitive regulation | 認知の調整 | | `本文 ch14` |
+| ecotone / ecotonal / ecotonality | エコトーン／エコトーン的／エコトーン性 | 二つの生態系の移行帯。境界が環境とのやりとりで動くことを言う | `本文 ch14` |
+| biological outlook | 生物学的な見方 | Tauber。還元主義的な「化学的な」視点と対になる | `本文 ch14` |
+| deflationary | 収縮的 | 同一性の概念について | `本文 ch14` |
+| negative image | 否定像 | 嫌悪の向かない所として浮かぶ個体 | `本文 ch14` |
+| antigen / autogen | 抗原／自己成分 | | `本文 ch14` |
+| shifting equilibrium / dynamic balance | 移り変わる均衡／動的なつりあい | | `本文 ch14` |
+| purification model | 清浄化モデル | エコトーンのモデルと対になる | `本文 ch14` |
+| penumbral consciousness / witness consciousness | 半影的な意識／証人としての意識 | 前者はウパニシャッド、後者はサーンキヤとアドヴァイタ | `本文 ch14` |
+| danger theory | 危険理論 | Matzinger | `本文 ch14` |
+| maximally connected causal stream | 最大限に連結した因果的な流れ | Ganeri が説一切有部の人格論をまとめた語 | `本文 ch14` |
