@@ -123,6 +123,11 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | āyu | persistence | — | 寿 | 命根の別名 | `本文 ch14` |
 | upāya | cognitive skill | — | 方便（訳文では「認知的な技能」と併記） | Ganeri は認知的な技能と熟達の役割として挙げる | `本文 ch14` |
 | Pudgalavāda | — | — | 補特伽羅論者 | | `本文 ch14` |
+| taṇhā | craving | — | 渇愛 | 漢訳は「愛」。Ganeri は「前に経験した記憶だけを理由とする欲求」と分析する | `本文 ch14` |
+| upādāna | clinging | — | 執着 | 漢訳は「取」。Ganeri は「反対の証拠があっても続けようとすること」と分析する | `本文 ch14` |
+| diṭṭhupādāna / sīlabbatupādāna / attavādupādāna | wrong-view / rites-and-rituals / self-theory clinging | — | 見／戒禁／我語への執着（見取・戒禁取・我語取） | ブッダゴーサでは欲への執着（kāmupādāna）を加えて四つ | `本文 ch14` |
+| vitakka / vicāra | thinking-of / thinking-about | `ans:dharma/vitarka` / `ans:dharma/vicara` | 尋／伺 | Ganeri は渇愛／執着の対と構造が似るとする | `本文 ch14` |
+| bhavacakka | Wheel of Existence | — | 有輪（十二縁起の輪） | | `本文 ch14` |
 
 ## 表 2　Ganeri・記憶研究の語
 
@@ -246,3 +251,9 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | penumbral consciousness / witness consciousness | 半影的な意識／証人としての意識 | 前者はウパニシャッド、後者はサーンキヤとアドヴァイタ | `本文 ch14` |
 | danger theory | 危険理論 | Matzinger | `本文 ch14` |
 | maximally connected causal stream | 最大限に連結した因果的な流れ | Ganeri が説一切有部の人格論をまとめた語 | `本文 ch14` |
+| autonoetic longing | オートノエティックな切望 | 渇愛の規定 | `本文 ch14` |
+| evidence-insensitive / open to evidence | 証拠に反応しない／証拠に開く | | `本文 ch14` |
+| desiring for / desiring in | 〜を求める欲求／〜のなかの欲求 | 行為しようとする意図と行為のなかの意図の区別にならう | `本文 ch14` |
+| quasi-memory | 準記憶 | これに基づく欲求は渇愛に入らない、とする | `本文 ch14` |
+| wish-fulfilment | 願望充足 | | `本文 ch14` |
+| retention / protention | 把持／予持 | フッサール | `本文 ch14` |
