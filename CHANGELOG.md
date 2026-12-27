@@ -3,6 +3,14 @@
 All notable changes to this project are documented in this file.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/); versioning follows [SemVer](https://semver.org/).
 
+## Unreleased
+
+### Added
+
+- **Theme 13: *After "I Have to Become Somebody" Went Away*** (Japanese original *「何者かにならなければ」が、消えたあと* + English translation, 2026-12-27). A first-person essay on a belief that ended without the author becoming anyone, read through Laukkonen & Slagter (2021) and the podcast *Pivot Points* as the author's own interpretation; whether that mechanism is what happened is left unknown. Published on note (JA) and Substack (EN) the same day.
+- **`graph.jsonld` expansion** — Theme 13 node (`ans:theme/13-somebody-belief-model-revision`) + 2 essay nodes (ja / en) + 1 reference node (Laukkonen's personal bio). Total node count 380 → 384; references 128 → 129.
+- **`README` (JA / EN), `llms.txt`, `llms-full.txt`** — Theme 13 row / section added; counts updated.
+
 ## v0.6.0 — Themes 10 and 11 added: the Four Noble Truths in Lean; sectarian dispute as an essentially contested concept (2026-11-14)
 
 ### Added

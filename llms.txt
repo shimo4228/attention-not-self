@@ -8,13 +8,13 @@
 
 ## Recommended reading order
 
-1. [`graph.jsonld`](graph.jsonld) — structured knowledge graph (380 nodes, schema.org JSON-LD)
+1. [`graph.jsonld`](graph.jsonld) — structured knowledge graph (384 nodes, schema.org JSON-LD)
 2. [`llms-full.txt`](llms-full.txt) — full FAQ + glossary + prior research reference table
 3. Individual essays under "Essays" sections below
 
 ## Core documentation
 
-- [`graph.jsonld`](graph.jsonld): JSON-LD knowledge graph (380 nodes: 12 themes, 24 essays, 5 traditions, ~140 dharmas, ~42 concepts, 11 frameworks, 128 references). Interactive viewer at https://shimo4228.github.io/attention-not-self/
+- [`graph.jsonld`](graph.jsonld): JSON-LD knowledge graph (384 nodes: 13 themes, 26 essays, 5 traditions, ~140 dharmas, ~42 concepts, 11 frameworks, 129 references). Interactive viewer at https://shimo4228.github.io/attention-not-self/
 - [Full AI Reference](llms-full.txt): self-contained FAQ, glossary, and prior research references for AI agents
 - [README (English)](README.en.md): human-facing project overview
 - [README (Japanese, canonical)](README.md): 日本語版プロジェクト正本
@@ -105,6 +105,14 @@ Takes the podcast *Pivot Points* (Oshan Jarow, 2026), which defines a "pivot poi
 
 - [Who Certifies a Sudden Awakening?](Who%20Certifies%20a%20Sudden%20Awakening%20-%20Comparing%20Concepts%20of%20Transformative%20Experience.md): English canonical version.
 - [突然の目覚めは誰が認定するのか（日本語）](%E7%AA%81%E7%84%B6%E3%81%AE%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AF%E8%AA%B0%E3%81%8C%E8%AA%8D%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%20-%20%E8%BB%A2%E6%8F%9B%E4%BD%93%E9%A8%93%E3%81%AE%E6%A6%82%E5%BF%B5%E6%AF%94%E8%BC%83%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md): Japanese mirror.
+
+## Essays — Theme 13: After "I Have to Become Somebody" went away (2026-12-27)
+
+A first-person essay. The belief "I have to become somebody" ended without the author becoming anyone; he had not known he held it and found words for it only afterwards. The sentence leaves blank what one is supposed to become. Using Laukkonen & Slagter (2021) and Laukkonen's remarks on the podcast *Pivot Points* (prediction error can be reduced by acting to satisfy a want, or by changing the model), the author offers as his own interpretation that the model changed; neither source discusses "becoming somebody", and whether his experience came about this way is left unknown. The felt sense fades, the understanding stays, and wants become less likely to bind to the story "without it I am unhappy". Wanting, anger and attachment to a good bodily and mental state remain. AI-mediated writing.
+
+- [「何者かにならなければ」が、消えたあと（日本語）](%E3%80%8C%E4%BD%95%E8%80%85%E3%81%8B%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%91%E3%82%8C%E3%81%B0%E3%80%8D%E3%81%8C%E6%B6%88%E3%81%88%E3%81%9F%E3%81%82%E3%81%A8%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%EF%BC%89.md): Japanese original.
+- [After "I Have to Become Somebody" Went Away](After%20I%20Have%20to%20Become%20Somebody%20Went%20Away.md): English translation.
+- Published 2026-12-27: [note (Japanese)](https://note.com/sakamaki4228/n/n933306c985cb), [Substack (English)](https://shimo4228.substack.com/p/after-i-have-to-become-somebody-went).
 
 ## Comparison tables (data)
 
