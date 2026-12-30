@@ -257,3 +257,26 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 | quasi-memory | 準記憶 | これに基づく欲求は渇愛に入らない、とする | `本文 ch14` |
 | wish-fulfilment | 願望充足 | | `本文 ch14` |
 | retention / protention | 把持／予持 | フッサール | `本文 ch14` |
+
+## 表 3　Laukkonen & Slagter (2021) の語
+
+"From many to (n)one: Meditation and the plasticity of the predictive mind"（*Neuroscience and Biobehavioral
+Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC BY 4.0）を読むときの訳語。
+この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30）。
+
+| 英語 | 採用する日本語 | 別訳・注意 | 確認 |
+|---|---|---|---|
+| predictive processing | 予測処理 | | `本文 1節` |
+| generative model | 生成モデル | | `本文 1節` |
+| plasticity | 可塑性 | 外から形を受け取る力だけでなく、内から形を作り出す力も指す | `本文 1節` |
+| temporal depth / temporally deep | 時間的な深さ／時間的に深い | 心の処理が、いまの感覚から離れて、先や過去の時間まで広がる度合い | `本文 1節` |
+| counterfactual depth | 反実仮想の深さ | temporal depth とほぼ同じ意味で使われる | `本文 1節` |
+| abstraction | 抽象 | 時間的に深いことと、ほぼ重ねて使われる | `本文 1節` |
+| here and now | いまここ | | `本文 1節` |
+| awareness | 気づき | sati（念）の訳にも「気づき」が当てられるので、混同しない | `本文 1節` |
+| fall away | 抜け落ちる | 禅の「脱落」を思わせるが、そこから採った訳ではない | `本文 1節` |
+| focused attention (meditation) | 集中瞑想 | 表 1 の focusing（作意）とは別の語 | `本文 1節` |
+| open monitoring (meditation) | オープンモニタリング瞑想 | | `本文 1節` |
+| non-dual (meditation) | 非二元の瞑想 | | `本文 1節` |
+| many-to-(n)one | 多から（非）一へ | none と one を重ねた書き方。one は「二つでない」の意と、論文の注にある | `本文 1節` |
+| pure awareness | 純粋な気づき | | `本文 1節` |
