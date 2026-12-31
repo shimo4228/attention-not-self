@@ -262,7 +262,7 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 
 "From many to (n)one: Meditation and the plasticity of the predictive mind"（*Neuroscience and Biobehavioral
 Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC BY 4.0）を読むときの訳語。
-この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30）。
+この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30、2026-12-31）。
 
 | 英語 | 採用する日本語 | 別訳・注意 | 確認 |
 |---|---|---|---|
@@ -280,3 +280,18 @@ Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC 
 | non-dual (meditation) | 非二元の瞑想 | | `本文 1節` |
 | many-to-(n)one | 多から（非）一へ | none と one を重ねた書き方。one は「二つでない」の意と、論文の注にある | `本文 1節` |
 | pure awareness | 純粋な気づき | | `本文 1節` |
+| prediction error | 予測誤差 |  | `本文 2.1節` |
+| stubborn (predictions) | 頑固な（予測） | 変わりにくい予測。体温、体があること、など | `本文 2.1節` |
+| priors / prior beliefs | 事前の考え（事前分布） |  | `本文 2.1節` |
+| precision / precision-weighting | 精度／精度の重みづけ | 予測誤差がどれくらい当てになるか。それに応じて重く扱うこと | `本文 2.3節` |
+| bare attention | むき出しの注意 | 選り好みしない注意 | `本文 2.3節` |
+| perceptual inference | 知覚的推論 | モデルのほうを変えて予測誤差を小さくする道 | `本文 2.2節` |
+| active inference | 能動的推論 | 予測のとおりになるように行動する道 | `本文 2.2節` |
+| self-model | 自己のモデル |  | `本文 2.4節` |
+| narrative self | 物語る自己 | ギャラガー（2000年）の分け方 | `本文 2.4節` |
+| experiencing self | 経験する自己 | いまの体の感じと出来事への気づき | `本文 2.4節` |
+| minimal self | 最小限の自己 |  | `本文 2.4節` |
+| fact free learning | 事実なしの学習 | 新しい観測も能動的推論も使わずに、モデルを直すこと | `本文 2.5節` |
+| insight | 洞察 | ここでは「わかった」と思う瞬間。vipassanā（観）の訳語としての洞察と混同しない | `本文 2.5節` |
+| Bayesian model reduction | ベイズモデル縮約 |  | `本文 2.5節` |
+| in-active inference | 動かない推論 | active inference に否定の in を付けた言い方 | `本文 2.5節` |
