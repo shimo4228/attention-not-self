@@ -262,7 +262,7 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 
 "From many to (n)one: Meditation and the plasticity of the predictive mind"（*Neuroscience and Biobehavioral
 Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC BY 4.0）を読むときの訳語。
-この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30、2026-12-31）。
+この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30、2026-12-31、2027-01-01）。
 
 | 英語 | 採用する日本語 | 別訳・注意 | 確認 |
 |---|---|---|---|
@@ -295,3 +295,8 @@ Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC 
 | insight | 洞察 | ここでは「わかった」と思う瞬間。vipassanā（観）の訳語としての洞察と混同しない | `本文 2.5節` |
 | Bayesian model reduction | ベイズモデル縮約 |  | `本文 2.5節` |
 | in-active inference | 動かない推論 | active inference に否定の in を付けた言い方 | `本文 2.5節` |
+| meta-awareness | メタ的な気づき | いま注意がどうなっているかに気づいていること | `本文 3.1節` |
+| dereification | 実体視をやめること | 考えや感じを、現実をそのまま映したものと受け取らず、心の中の一つの過程と見ること。定訳は確かめていない | `本文 3.1節` |
+| relative precision | 相対的な精度 | 全体の中で占める割合としての精度。一つを上げれば、ほかは下がる | `本文 3.1節` |
+| equal precision | 同じ精度 | 感覚、考え、気分に等しく付けること | `本文 3.2節` |
+| craving / aversion | 渇愛／嫌悪 | craving は表 1（taṇhā）の訳語にそろえる | `本文 3.2節` |
