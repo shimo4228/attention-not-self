@@ -262,7 +262,7 @@ against the book. Buddhist terms themselves are canonical in [`graph.jsonld`](..
 
 "From many to (n)one: Meditation and the plasticity of the predictive mind"（*Neuroscience and Biobehavioral
 Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC BY 4.0）を読むときの訳語。
-この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30、2026-12-31、2027-01-01）。
+この表の `確認` 欄は、この論文の節を指す。訳語は Claude が決めた（著者の事前確認なし、2026-12-30、2026-12-31、2027-01-01、2027-01-02）。
 
 | 英語 | 採用する日本語 | 別訳・注意 | 確認 |
 |---|---|---|---|
@@ -300,3 +300,11 @@ Reviews* 128, 199–217、https://doi.org/10.1016/j.neubiorev.2021.06.021 、CC 
 | relative precision | 相対的な精度 | 全体の中で占める割合としての精度。一つを上げれば、ほかは下がる | `本文 3.1節` |
 | equal precision | 同じ精度 | 感覚、考え、気分に等しく付けること | `本文 3.2節` |
 | craving / aversion | 渇愛／嫌悪 | craving は表 1（taṇhā）の訳語にそろえる | `本文 3.2節` |
+| subject-object duality / distinction | 主客の区別 | 見る自分と、見られるものとの区別 | `本文 3.3節` |
+| meditative depth | 瞑想の深さ | 時間的に深い予測を、どれだけ作らずにいるか。時間的な深さとは向きが逆 | `本文 4節` |
+| ingrained (expectations) | 深く根づいた（予測） | | `本文 4節` |
+| counterfactual processing | 反実仮想（の処理） | まだ起きていない場合を思い描くこと | `本文 4.1節` |
+| state / trait | 状態／特性 | 最中のあり方と、続けた結果ふだんの生活に残る変わり方 | `本文 4.1節` |
+| pruning / prune away | 刈りこみ／刈りこんで、なくす | 反実仮想の木の枝を減らす、というたとえ | `本文 4.1節、5.1節` |
+| attentional blink | 注意のまばたき | 一つ目の標的に気を取られ、すぐあとの二つ目を見落とすこと | `本文 5.1節` |
+| (pain) intensity / unpleasantness | （痛みの）強さ／不快さ | | `本文 5.1節` |
